@@ -1,5 +1,5 @@
 name: UiPath Deploy
-description: 'Deploys .nupkg packages in the Github workspace directory to UiPath Orchestrator.'
+description: 'Deploys .nupkg packages in the Github workspace directory to UiPath Orchestrator'
 
 inputs:
   packagesPath:
@@ -27,7 +27,7 @@ inputs:
   orchestratorApplicationScope:
     description: 'Access scope for external application'
     required: false
-    default: 'OR.Execution OR.Folders'
+    default: 'OR.Default'
   orchestratorCreateProcess:
     description: 'Creates a process in the Orchestrator folder that is passed in the command' 
     required: false
